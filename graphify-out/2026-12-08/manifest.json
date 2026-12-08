@@ -1,0 +1,1742 @@
+{
+  "AGENTS.md": {
+    "mtime": 1788933585.7161171,
+    "ast_hash": "9381adf9ac95118d50099a5c4dd809a2",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1786033575.3914635,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "graphify-out/converted/API Frontpad_aa53c03b.md": {
+    "mtime": 1786033887.7486637,
+    "ast_hash": "3139adbbe10a472d7bee0a6c38b22e2a",
+    "semantic_hash": "3139adbbe10a472d7bee0a6c38b22e2a"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u043b\u043e\u0433\u043e CMYK.pdf": {
+    "mtime": 1786025217.9025092,
+    "ast_hash": "37814c51cd6cdce5cc6c2d85824280b1",
+    "semantic_hash": "37814c51cd6cdce5cc6c2d85824280b1"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u043b\u043e\u0433\u043e RGB.pdf": {
+    "mtime": 1786025217.9082494,
+    "ast_hash": "59cd759a3251261b4b8baf39a64ec3b6",
+    "semantic_hash": "59cd759a3251261b4b8baf39a64ec3b6"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u0428\u0420\u0418\u0424\u0422\u042b.png": {
+    "mtime": 1786025217.89051,
+    "ast_hash": "1ea644314263ec88bc8641dd01ad326a",
+    "semantic_hash": "1ea644314263ec88bc8641dd01ad326a"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u043b\u043e\u0433\u043e \u0431 \u0431\u0435\u0437 \u0444\u043e\u043d\u0430.png": {
+    "mtime": 1786025217.91475,
+    "ast_hash": "8a95761980d32e46593654ffafce57c7",
+    "semantic_hash": "8a95761980d32e46593654ffafce57c7"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u043b\u043e\u0433\u043e \u0431\u0435\u0437 \u0444\u043e\u043d\u0430.png": {
+    "mtime": 1786025217.9206247,
+    "ast_hash": "4d2859fcba6285fc4e742e1a58ce2f4d",
+    "semantic_hash": "4d2859fcba6285fc4e742e1a58ce2f4d"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u043b\u043e\u0433\u043e \u0447 \u0431\u0435\u0437 \u0444\u043e\u043d\u0430.png": {
+    "mtime": 1786025217.8669002,
+    "ast_hash": "82ee18debe5d273759dedf5e524f0ae7",
+    "semantic_hash": "82ee18debe5d273759dedf5e524f0ae7"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u043b\u043e\u0433\u043e.png": {
+    "mtime": 1786025217.8792667,
+    "ast_hash": "4734b2a0e74c0ed974b4c8438781d1c3",
+    "semantic_hash": "4734b2a0e74c0ed974b4c8438781d1c3"
+  },
+  "temp/\u043b\u043e\u0433\u043e\u0442\u0438\u043f/\u0446\u0432\u0435\u0442\u0430.png": {
+    "mtime": 1786025217.8844383,
+    "ast_hash": "46e90937605b560395a8de48497ba228",
+    "semantic_hash": "46e90937605b560395a8de48497ba228"
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u041a\u0430\u0432\u043a\u0430\u0437\u0441\u043a\u0430\u044f \u043a\u0443\u0440.PNG": {
+    "mtime": 1787675906.7586277,
+    "ast_hash": "de72e6882a392ae906ff8a19dd5508c5",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u041c\u0435\u0433\u0430\u043d\u0430\u0433\u0433\u0435\u0442\u0441 \u043a\u0443\u0440.PNG": {
+    "mtime": 1787675995.9329164,
+    "ast_hash": "a49c67a0e794cf536cea2c63e08cccb9",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0431\u0430\u0440\u0431\u0435\u043a\u044e \u043a\u0443\u0440.PNG": {
+    "mtime": 1786884803.1770012,
+    "ast_hash": "ea2f0eb6bb8eef4dec340dd0998c3d86",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0433\u0430\u0432\u0430\u0438\u0306\u0441\u043a\u0430\u044f \u043a\u0443\u0440.PNG": {
+    "mtime": 1787674858.559358,
+    "ast_hash": "afb4bdefcc4d90731383be2e131ba1bc",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0434\u0435\u0440\u0435\u0432\u0435\u043d\u0441\u043a\u0430\u044f \u043a\u0443\u0440.PNG": {
+    "mtime": 1787675769.8362882,
+    "ast_hash": "a7cf8b6334230914d34645cc3c8253ea",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0438\u0442\u0430\u043b\u044c\u044f\u043d\u0441\u043a\u0430\u044f \u043e\u0441\u0442\u0440\u0430\u044f .PNG": {
+    "mtime": 1786884803.300009,
+    "ast_hash": "ae2e32648c9c515293c5646a0e9fd023",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u043a\u043b\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043a\u0443\u0440.PNG": {
+    "mtime": 1786884803.3578835,
+    "ast_hash": "6462d3986cac1facbdf7c3ee53e6fc11",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u043f\u0438\u043a\u0430\u043d\u0442\u043d\u0430\u044f (\u043e\u0441\u0442\u0440\u0430\u044f) \u043a\u0443\u0440.PNG": {
+    "mtime": 1786884803.339211,
+    "ast_hash": "eedb1d3e86f3cd8bcd164ef225215767",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0441\u044b\u0440\u043d\u0430\u044f \u043a\u0443\u0440.PNG": {
+    "mtime": 1786884803.1519983,
+    "ast_hash": "5364bd1d293be759f29f07872ef60598",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0444\u0440\u0435\u043d\u0441\u0438\u0441 \u0431\u0435\u043a\u043e\u043d \u043a\u0443\u0440.PNG": {
+    "mtime": 1787677190.3700984,
+    "ast_hash": "d22941c151372870749705eb9106bb1a",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0447\u0435\u0441\u043d\u043e\u0447\u043d\u0430\u044f \u043a\u0443\u0440 .PNG": {
+    "mtime": 1786884803.1969209,
+    "ast_hash": "d1ca907a00f70888455c6b1e3e0adf58",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0448\u043b\u044b\u043a \u0432 \u043b\u0430\u0432\u0430\u0448\u0435 \u043a\u0443\u0440\u0438\u043d\u044b\u0438\u0306 .PNG": {
+    "mtime": 1786884803.3933957,
+    "ast_hash": "22911a25656b6a5a0f2ee26f16432c5a",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0448\u043b\u044b\u043a \u0432 \u043b\u0430\u0432\u0430\u0448\u0435 \u0448\u0435\u044f \u0441\u0432\u0438\u043d.PNG": {
+    "mtime": 1786884803.2139213,
+    "ast_hash": "2e71f3a5a5e29d1d66e47360bb6762e1",
+    "semantic_hash": ""
+  },
+  "temp/back.png": {
+    "mtime": 1786969396.895427,
+    "ast_hash": "661f256ebbb292e6b2d79516858cf49f",
+    "semantic_hash": ""
+  },
+  "temp/ChatGPT Image 17 \u0430\u0432\u0433. 2026 \u0433., 19_33_44.png": {
+    "mtime": 1786970024.898023,
+    "ast_hash": "6309d2da54c3ec38185191c7db25e644",
+    "semantic_hash": ""
+  },
+  "temp/\u0428\u0430\u0443\u0440\u043c\u0430 \u0430\u0440\u0430\u0431\u0441\u043a\u0430\u044f \u043a\u0443\u0440.PNG": {
+    "mtime": 1786884803.3182096,
+    "ast_hash": "002ea06fb5316db215110bcf0e8ef741",
+    "semantic_hash": ""
+  },
+  "temp/\u0444\u043e\u0442\u043e/\u0428\u0430\u0443\u0440\u043c\u0430 \u0430\u0440\u0430\u0431\u0441\u043a\u0430\u044f.png": {
+    "mtime": 1786970024.898023,
+    "ast_hash": "6309d2da54c3ec38185191c7db25e644",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/shaurma.png": {
+    "mtime": 1786979630.284148,
+    "ast_hash": "89a4ee6eecc465e97c80a720887d9114",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/shahlik.png": {
+    "mtime": 1786979688.459352,
+    "ast_hash": "83a220b20ac315433ec8366136939910",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/package.json": {
+    "mtime": 1789637091.2518036,
+    "ast_hash": "d82ed1f66349e3f00cb12494cd4211f4",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/App.tsx": {
+    "mtime": 1789635400.0455234,
+    "ast_hash": "6198f265c773f62a45b1ff7d8fceb9d5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/ScrollToTop.tsx": {
+    "mtime": 1787563561.3231187,
+    "ast_hash": "67503b741b6c000d0d460581ff3ebb71",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/providers/theme.tsx": {
+    "mtime": 1786987884.3844824,
+    "ast_hash": "39c0225d95c16947b483029e13f2ce9b",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/router.tsx": {
+    "mtime": 1789636922.7226276,
+    "ast_hash": "3c6ed61db9f8a4e0e4fa9c9719515b74",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/addon/model.ts": {
+    "mtime": 1786987516.679841,
+    "ast_hash": "2e8a9e32b6c72cac66a5de03ba3b2ca7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/banner/model.ts": {
+    "mtime": 1788837500.946019,
+    "ast_hash": "2d7dabbe4725a34efed3fb1df2a1a5b2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/category/model.ts": {
+    "mtime": 1787473129.0893319,
+    "ast_hash": "57c6dba60c5cabc34cfbb8fd0865b19e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/order/model.ts": {
+    "mtime": 1788950359.5218613,
+    "ast_hash": "2fc5d2c79a097566972bf3b238f4c8b7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/lib.ts": {
+    "mtime": 1788107908.0698833,
+    "ast_hash": "9dad9fe7470be022f0c13425623ecd95",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/model.ts": {
+    "mtime": 1789055682.5243769,
+    "ast_hash": "d4d475f5e5355d152876e352cb8e54fe",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/ui/ProductCard.tsx": {
+    "mtime": 1789055715.7179031,
+    "ast_hash": "2b908cd393716bfc7e22881b5dc372bd",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/ui/ProductCardCompact.tsx": {
+    "mtime": 1789055997.0858252,
+    "ast_hash": "2cb59efdaa435fc565eabe53b6e1305a",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/lib/useAddProduct.ts": {
+    "mtime": 1787563565.949099,
+    "ast_hash": "428b37201adde58a4206cb717c08ad4d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/model/selectors.ts": {
+    "mtime": 1788518177.1020153,
+    "ast_hash": "7f0629c29230874f0796d68bc28162f9",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/model/store.ts": {
+    "mtime": 1788852946.8943727,
+    "ast_hash": "4404070e72af65b542ced06a77bb000d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartLineRow.tsx": {
+    "mtime": 1789633530.946448,
+    "ast_hash": "6d8718e9089c0620ed5b53e1ed93591e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartPanel.tsx": {
+    "mtime": 1789633521.33611,
+    "ast_hash": "98f372dd66c6c2907123bde816f1c3a6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/search/SearchDialog.tsx": {
+    "mtime": 1789635429.216693,
+    "ast_hash": "2d635a82ceaf182e4ca9226b61fc2ec3",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/theme-toggle/ThemeToggle.tsx": {
+    "mtime": 1789056220.5636683,
+    "ast_hash": "607b53266a1c7eaedf20b0802bc6529e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/main.tsx": {
+    "mtime": 1786988679.8199248,
+    "ast_hash": "612f6d98f4a27ee3b466dd9ff54eb7af",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/addons.ts": {
+    "mtime": 1786987806.4019766,
+    "ast_hash": "7bb85b764d0ebdd0805107a74f0fb7ea",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/banners.ts": {
+    "mtime": 1787472799.059687,
+    "ast_hash": "e3714bac68f9c8f32454b883c08089fb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/categories.ts": {
+    "mtime": 1786987544.6778224,
+    "ast_hash": "fc858c899d1c4381b30e420e8ee05788",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/orders.ts": {
+    "mtime": 1787234292.4508848,
+    "ast_hash": "1984d335d691e999392dc1ba2589e7ec",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/products.ts": {
+    "mtime": 1788839900.458333,
+    "ast_hash": "c1772caa55a9300cc7a0ef057d0969b2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/AdminPage.tsx": {
+    "mtime": 1788515257.295179,
+    "ast_hash": "11c7db991de58cdbfa29d9bc79e36984",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/model.ts": {
+    "mtime": 1788514057.8039136,
+    "ast_hash": "a7776e0f96ae782b72a45059df10a7da",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/ProductEditor.tsx": {
+    "mtime": 1789055718.034034,
+    "ast_hash": "f61f3cdc69e10e4ccfc2664fea3704ef",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/AdminCard.tsx": {
+    "mtime": 1786988444.8890648,
+    "ast_hash": "3ef33171317b2408361f2cfce47c7cf0",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/AdminSidebar.tsx": {
+    "mtime": 1787891944.8687215,
+    "ast_hash": "b7bf31531e6895650f7cde61ee9d249d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/AdminTopbar.tsx": {
+    "mtime": 1787891932.4657807,
+    "ast_hash": "ec4c8ac3fc3d61085e7375af0a7a8c52",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/DataTable.tsx": {
+    "mtime": 1787231020.8923519,
+    "ast_hash": "c22d57cccb3956b8404ddf88b02b7746",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/HomePage.tsx": {
+    "mtime": 1789636938.3650737,
+    "ast_hash": "e7a25ad70f52b0f70e87eb0ddfa8e462",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/ui/DesktopHome.tsx": {
+    "mtime": 1789636969.2824492,
+    "ast_hash": "1952c86676bcf5d8265b91be8a847d0f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/ui/MobileHome.tsx": {
+    "mtime": 1789631770.0233226,
+    "ast_hash": "8c7f518f7313d44a4906c52f325c2a77",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/ProductPage.tsx": {
+    "mtime": 1789635488.4525793,
+    "ast_hash": "18c27d63505516c32f32b1c1e2c53aa2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/ui/AddonRow.tsx": {
+    "mtime": 1789056194.801656,
+    "ast_hash": "816dbed490b9bcabf90f198998aa0882",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/ui/FreshStamp.tsx": {
+    "mtime": 1787109544.0093424,
+    "ast_hash": "229c5820392b695a110aaba62ac95548",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/config/site.ts": {
+    "mtime": 1788518175.9718037,
+    "ast_hash": "8c0076fc3823991ecb696259fc929112",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/hooks/useMediaQuery.ts": {
+    "mtime": 1786988234.5495827,
+    "ast_hash": "054234ace9ee958ac7a0364a2dd754e5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/cn.ts": {
+    "mtime": 1786987291.6350298,
+    "ast_hash": "5a6fd53fdcf2be529e9cc0b718fde352",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/format.ts": {
+    "mtime": 1789055687.2158363,
+    "ast_hash": "9ce546a73355292ca49fdbf4ab25cde6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/badge.tsx": {
+    "mtime": 1786987325.6202238,
+    "ast_hash": "c0466f8984d4ea27080e3216dd615525",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/button.tsx": {
+    "mtime": 1787066898.2541492,
+    "ast_hash": "d7fe9277dccafe6ff6e0033dd4427645",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/chip.tsx": {
+    "mtime": 1787680004.5220757,
+    "ast_hash": "53797d65be1588a724207278741dc9fb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/input.tsx": {
+    "mtime": 1787465290.3255882,
+    "ast_hash": "4b0802beea0b17a3046aedb0a6353cf8",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/rating.tsx": {
+    "mtime": 1789055958.5810213,
+    "ast_hash": "53d497a667e829c95884ff48ba4965f3",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/segmented.tsx": {
+    "mtime": 1787055888.3215976,
+    "ast_hash": "218cdc5932156a60e2be7bdd38dd1503",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/sheet.tsx": {
+    "mtime": 1789635416.2654877,
+    "ast_hash": "2c256fe8e2bf69fe9caebd50ce27251e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/stepper.tsx": {
+    "mtime": 1787680021.1513188,
+    "ast_hash": "b7eebd863ef72aa370e841cb0a22998f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/surface.tsx": {
+    "mtime": 1786987350.621817,
+    "ast_hash": "5f75b2d62cb26e7b06d367de18036133",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/tooltip.tsx": {
+    "mtime": 1786987453.5018961,
+    "ast_hash": "e800350c65cdc63deee904fbe87fca84",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/vite-env.d.ts": {
+    "mtime": 1787890171.317223,
+    "ast_hash": "410b2497c94bd863c24a08d1e2b23166",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/catalog/CategoryTiles.tsx": {
+    "mtime": 1789629893.2341225,
+    "ast_hash": "508e6ecdd7d4f8efdf61faf515d8c5f8",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/header/FloatingActions.tsx": {
+    "mtime": 1789056214.832806,
+    "ast_hash": "95eef6c8db5bdb6acb8dfa2e91d7d1cf",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/hero/HeroBanner.tsx": {
+    "mtime": 1788837945.281035,
+    "ast_hash": "fa07dca75bbb06c882fa9a58c6190b36",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/mobile/AddressBar.tsx": {
+    "mtime": 1787234652.0019703,
+    "ast_hash": "9af631a4c4aac939cae4d7f22e930538",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/mobile/MobileHeader.tsx": {
+    "mtime": 1786988197.4666636,
+    "ast_hash": "7503a9f36682c064fd80908383da3851",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/mobile/MobileTabBar.tsx": {
+    "mtime": 1789056099.407677,
+    "ast_hash": "90f214f9f556619a1a5db3bf24964878",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/promo/PromoBanner.tsx": {
+    "mtime": 1788519306.869487,
+    "ast_hash": "ae23067efbf111c20e31d737754c6346",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/sidebar/Sidebar.tsx": {
+    "mtime": 1789630093.7038794,
+    "ast_hash": "521fdf4fee5df32f0b891aefb8d17b25",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/tsconfig.json": {
+    "mtime": 1786988708.1495595,
+    "ast_hash": "e0fb8217bd6357604e825373ce40834b",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/vite.config.ts": {
+    "mtime": 1787892313.0755813,
+    "ast_hash": "a0118759da4a1a67d5c784afb2f9f946",
+    "semantic_hash": ""
+  },
+  "temp/sample_colors.py": {
+    "mtime": 1786987020.9382038,
+    "ast_hash": "7c94d9fd55d019aee6504007af74d9a7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/index.html": {
+    "mtime": 1789637038.2160313,
+    "ast_hash": "747a6af4ced61272b37bf30abe0e48e2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/combo.png": {
+    "mtime": 1786985445.351217,
+    "ast_hash": "e5c2164f6dfd7108e21a0842fc209dd2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/drinks.png": {
+    "mtime": 1786979947.6132717,
+    "ast_hash": "8c5f8077ae6cfe5bfaecec0cc435b675",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/garnir.png": {
+    "mtime": 1786980017.8622496,
+    "ast_hash": "7005d9ce270d473f0823d5b183913682",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/pizza.png": {
+    "mtime": 1786979739.4031737,
+    "ast_hash": "2c27f456b447c41a8065b8b2024ab9dc",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/shahlik.png": {
+    "mtime": 1786979688.459352,
+    "ast_hash": "83a220b20ac315433ec8366136939910",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/shaurma.png": {
+    "mtime": 1786979630.284148,
+    "ast_hash": "89a4ee6eecc465e97c80a720887d9114",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/logo/logo-black.png": {
+    "mtime": 1786025217.8669002,
+    "ast_hash": "82ee18debe5d273759dedf5e524f0ae7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/logo/logo-white.png": {
+    "mtime": 1786025217.91475,
+    "ast_hash": "8a95761980d32e46593654ffafce57c7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/logo/logo.png": {
+    "mtime": 1786025217.9206247,
+    "ast_hash": "4d2859fcba6285fc4e742e1a58ce2f4d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/pattern/back.png": {
+    "mtime": 1786969396.895427,
+    "ast_hash": "661f256ebbb292e6b2d79516858cf49f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shashlik-lavash-kur.jpg": {
+    "mtime": 1786890545.9005883,
+    "ast_hash": "0e245752f8d77ef22b975e7d8162e116",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shashlik-lavash-sheya.jpg": {
+    "mtime": 1786890546.5131507,
+    "ast_hash": "a0915bee146d2f22d02f220ee7935057",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-arabskaya.jpg": {
+    "mtime": 1786970396.8157444,
+    "ast_hash": "55d83042970ecdc49dd391c1466a776b",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-barbekyu.jpg": {
+    "mtime": 1786890545.9718614,
+    "ast_hash": "bfa47a690c1997ee53c23e3760ff2beb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-chesnochnaya.jpg": {
+    "mtime": 1786890546.140523,
+    "ast_hash": "af404f5683fb5e28c99152d8cc2ff431",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-derevenskaya.jpg": {
+    "mtime": 1786890546.443444,
+    "ast_hash": "b7fc2147a2e402e118b2af272bd8d50f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-frensis-bekon.jpg": {
+    "mtime": 1786890545.7804842,
+    "ast_hash": "d9bb57b7cd1dbb06a4251b1609aef2de",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-gavayskaya.jpg": {
+    "mtime": 1786890546.3173668,
+    "ast_hash": "35da6f64697a962108e78e9a9263ac9c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-italyanskaya.jpg": {
+    "mtime": 1786890546.1968045,
+    "ast_hash": "eba80f46a0fe6740104f63f8ce7e4e10",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-kavkazskaya.jpg": {
+    "mtime": 1786890546.3751416,
+    "ast_hash": "878d5fb1947de6c1d4dffb4ecfb76fde",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-klassicheskaya.jpg": {
+    "mtime": 1786890545.8375804,
+    "ast_hash": "519f80230606deac0fb73589c805c8a1",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-meganaggets.jpg": {
+    "mtime": 1786890546.0908074,
+    "ast_hash": "869b22f77f10008105c9a5c92a2a4aed",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-pikantnaya.jpg": {
+    "mtime": 1786890546.2509928,
+    "ast_hash": "c2d0535bcf2e13be93e5ac9f78302948",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/products/shawarma-syrnaya.jpg": {
+    "mtime": 1786890545.6965845,
+    "ast_hash": "d57cdde79047bc05416b8d95ad2b95c6",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/combo.png": {
+    "mtime": 1786985445.351217,
+    "ast_hash": "e5c2164f6dfd7108e21a0842fc209dd2",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/drinks.png": {
+    "mtime": 1786979947.6132717,
+    "ast_hash": "8c5f8077ae6cfe5bfaecec0cc435b675",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/garnir.png": {
+    "mtime": 1786980017.8622496,
+    "ast_hash": "7005d9ce270d473f0823d5b183913682",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/pizza.png": {
+    "mtime": 1786979739.4031737,
+    "ast_hash": "2c27f456b447c41a8065b8b2024ab9dc",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/model/panel.ts": {
+    "mtime": 1787064700.634964,
+    "ast_hash": "20d92a7ac2ab817fead4962a57c5fd95",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartDock.tsx": {
+    "mtime": 1787067142.8038697,
+    "ast_hash": "3425da12aa4a99637f250cf2174c220f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartToggle.tsx": {
+    "mtime": 1789056226.5012138,
+    "ast_hash": "3270ddc6eff2aa3f661a26fdff9aeb5c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/ui/NutritionHint.tsx": {
+    "mtime": 1788107911.02291,
+    "ast_hash": "850ec231998577ea6e728fb89fa7d7b7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/kcal.png": {
+    "mtime": 1787056166.3873048,
+    "ast_hash": "5f69c783fac20c933e133a572b4f6477",
+    "semantic_hash": ""
+  },
+  "temp/\u0438\u043a\u043e\u043d\u043a\u0438/kcal.png": {
+    "mtime": 1787055246.4037242,
+    "ast_hash": "680d8244565f2343f78eb270cd6bb754",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/category/ui/CategoryIcon.tsx": {
+    "mtime": 1787069863.4178529,
+    "ast_hash": "425351ed0ec0bb349d26b5a5ee4fcb93",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/hooks/useInView.ts": {
+    "mtime": 1787068273.792084,
+    "ast_hash": "03b9c5543e3e42beb04c578f1caf424b",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/glass.tsx": {
+    "mtime": 1787188428.0369587,
+    "ast_hash": "25bf5effd9c04ba212e8ded7ce8108af",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/header/StickyBar.tsx": {
+    "mtime": 1788839824.9084003,
+    "ast_hash": "f4db8805a90255805470675927e32516",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/sidebar/rail.ts": {
+    "mtime": 1787068429.8616803,
+    "ast_hash": "c0b63265d03678efc5bfbf88076d05df",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/scripts/gen-glass-noise.mjs": {
+    "mtime": 1787186666.744964,
+    "ast_hash": "f559145036be46e35c458c6fe23bbaf0",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/motion-features.ts": {
+    "mtime": 1787188718.1578052,
+    "ast_hash": "f15c9ab1f6fcd14acd6cb15b60adcb58",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/hooks/useSettling.ts": {
+    "mtime": 1788836685.7210083,
+    "ast_hash": "2fb0b5087a314d0ff5d058cfa94d1788",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/pattern/glass-noise.png": {
+    "mtime": 1787186672.7800956,
+    "ast_hash": "ce315989c4d30f2398c06fa1b4b6412e",
+    "semantic_hash": ""
+  },
+  "Tasks/TASK_DB.md": {
+    "mtime": 1788950435.9747646,
+    "ast_hash": "0b0c059f33aade8847f68b691567fa60",
+    "semantic_hash": ""
+  },
+  "Tasks/schema.json": {
+    "mtime": 1789056730.2828574,
+    "ast_hash": "3590a4d0193c028eba9e99a81a86f406",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/pb.ts": {
+    "mtime": 1787575566.6037102,
+    "ast_hash": "c2be28baea69d1fbf9f57f562a52a39a",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/query-client.ts": {
+    "mtime": 1789633473.919271,
+    "ast_hash": "36f62c10f8279069fcfbbbbcd7421662",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/addon/api.ts": {
+    "mtime": 1789633476.0945928,
+    "ast_hash": "c7ba474ed944e6b0fa4e24a0183bb073",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/banner/api.ts": {
+    "mtime": 1788837566.5621948,
+    "ast_hash": "cedefa27083976efb48f159dd6dbb240",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/category/api.ts": {
+    "mtime": 1787231402.3958435,
+    "ast_hash": "667dee823763da26abd2f61a0f32554c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/order/api.ts": {
+    "mtime": 1788513828.1651917,
+    "ast_hash": "9af9473314a4536c625bf77456c858cb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/api.ts": {
+    "mtime": 1789633476.6981716,
+    "ast_hash": "c36b54896bccb323dffc943183687e17",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/AdminLogin.tsx": {
+    "mtime": 1787199687.1520293,
+    "ast_hash": "88ab1c2e9fc18575f1224fbb02d84308",
+    "semantic_hash": ""
+  },
+  "Tasks/TASK_ADMIN.md": {
+    "mtime": 1788839948.8479626,
+    "ast_hash": "9fc1c4293f1a65bfaf8b9567f31d3f16",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/motion-features-max.ts": {
+    "mtime": 1787230123.2163613,
+    "ast_hash": "5872a65360e7935ef1d764a53b834f76",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/counts.ts": {
+    "mtime": 1787230342.7283926,
+    "ast_hash": "87dcffbcaaa619ecff5b4f027d82e617",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/EmptyState.tsx": {
+    "mtime": 1787231010.6267538,
+    "ast_hash": "e2c001f8d822e0472ee3d642fdc30478",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/SectionShell.tsx": {
+    "mtime": 1787230997.4389844,
+    "ast_hash": "a661c1909b18c15d9f981ca4caad35b5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/SkeletonRows.tsx": {
+    "mtime": 1787231003.9483366,
+    "ast_hash": "57d198edd7513e5ec49d61378bc0668d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/SortableList.tsx": {
+    "mtime": 1787462288.1591115,
+    "ast_hash": "440beae93f94508b3554d35eb790d164",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/Toolbar.tsx": {
+    "mtime": 1787231069.7867105,
+    "ast_hash": "f68ab36f26eeeffd7e726b79a3ac9e64",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/crud.ts": {
+    "mtime": 1787237667.127323,
+    "ast_hash": "f49e54fdb58de3ca02d76a965ba745a1",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/files.ts": {
+    "mtime": 1788839934.348097,
+    "ast_hash": "2097d616eaa2302c9f6c0cbffa3bb97d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/realtime.ts": {
+    "mtime": 1787233100.0719223,
+    "ast_hash": "5edb27212b771cfbfd7577a02dda9e56",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/confirm-dialog.tsx": {
+    "mtime": 1787230989.2286413,
+    "ast_hash": "aba9e6cd6070e3db8e758c49eb8e8940",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/image-field.tsx": {
+    "mtime": 1787230973.245406,
+    "ast_hash": "18af3117f6cc5c6be88aea6e396a9979",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/select.tsx": {
+    "mtime": 1788851670.6978853,
+    "ast_hash": "9198138deea7161c208b7af769507919",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/switch.tsx": {
+    "mtime": 1787230929.9798777,
+    "ast_hash": "1ff53f252c710afc49608373dddbafc3",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/coupon/api.ts": {
+    "mtime": 1788513887.392607,
+    "ast_hash": "a2fed470040a9f04b827cc1c17435eee",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/coupon/model.ts": {
+    "mtime": 1788513835.5635197,
+    "ast_hash": "d1ec8402f9491f37b9504c4eb8d367cb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/customer/api.ts": {
+    "mtime": 1787233768.4125714,
+    "ast_hash": "fd5d7a1953e8cf7c5b47813cae0236d7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/customer/model.ts": {
+    "mtime": 1787233651.022041,
+    "ast_hash": "acab94f0c5ce86b8f26a6dcc96f4129f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/lib/articles.ts": {
+    "mtime": 1787231928.6526597,
+    "ast_hash": "6e3ca8ad3baea07b8778242948a27ff9",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/settings/api.ts": {
+    "mtime": 1788950491.4046912,
+    "ast_hash": "a21cd34426b464e518e31efb54b74a8c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/settings/model.ts": {
+    "mtime": 1788950360.5647416,
+    "ast_hash": "7d60d8166f0ef44c4049ed8ae61253ae",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/staff/api.ts": {
+    "mtime": 1787233964.1748667,
+    "ast_hash": "d7bb95eae960ed677e71f734e595ea9e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/addons/AddonForm.tsx": {
+    "mtime": 1787231684.1249928,
+    "ast_hash": "6e7c860f584269244758a615505dc3f4",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/addons/AddonsSection.tsx": {
+    "mtime": 1787231670.7039175,
+    "ast_hash": "fe0a37fed6de09dd9bfa30a46bd8b705",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/banners/BannerForm.tsx": {
+    "mtime": 1788837809.8155825,
+    "ast_hash": "fdcf0fd2152d87a8e00dddb0bdfb307e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/banners/BannersSection.tsx": {
+    "mtime": 1787472807.553112,
+    "ast_hash": "a3721922058d13cdef6532e0f07c7269",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/categories/CategoriesSection.tsx": {
+    "mtime": 1788839855.4058905,
+    "ast_hash": "6a0ca9f5794e1692f9021497b43e8391",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/categories/CategoryForm.tsx": {
+    "mtime": 1787231401.9235003,
+    "ast_hash": "982fe60954fb94b1bee17684b18fc45c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/coupons/CouponForm.tsx": {
+    "mtime": 1788513944.2715075,
+    "ast_hash": "558d56a0500e6a74cc1af28341314ca6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/coupons/CouponsSection.tsx": {
+    "mtime": 1787234248.588752,
+    "ast_hash": "2e3e91fc0f0e49608c9569068b18fdb5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/customers/CustomerDrawer.tsx": {
+    "mtime": 1788514302.9738133,
+    "ast_hash": "cf86671dba5896bc611726a4db91f269",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/customers/CustomersSection.tsx": {
+    "mtime": 1787233735.289085,
+    "ast_hash": "a9001d5501c861384b4acd92c8ad9ba0",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/orders/OrderDrawer.tsx": {
+    "mtime": 1787551107.1892357,
+    "ast_hash": "bb1a5ec0e635c0bd380b07034a03640e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/orders/OrdersSection.tsx": {
+    "mtime": 1788950425.2432108,
+    "ast_hash": "366fe57e3307e7e82b60ce18f98ecd6f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/ArticleMatrix.tsx": {
+    "mtime": 1787895633.230275,
+    "ast_hash": "c735a37dc80bc6d10ddc0ce12ac592f5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/ProductCreateForm.tsx": {
+    "mtime": 1788837788.5357814,
+    "ast_hash": "11b5db0a15817855a8fbfa53d0f31472",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/ProductsSection.tsx": {
+    "mtime": 1787564799.3584723,
+    "ast_hash": "2e4a0b80d129b7c51a565cbd5d1bb555",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/reviews/ReviewsSection.tsx": {
+    "mtime": 1787233449.0317984,
+    "ast_hash": "ab869fa0f3040ea852d5205497f108e2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/settings/FrontpadPanel.tsx": {
+    "mtime": 1788950398.9370992,
+    "ast_hash": "6a21673d565f7f62dbf42f62ec6cfc1b",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/settings/SettingsSection.tsx": {
+    "mtime": 1788519292.9700384,
+    "ast_hash": "da611f26abc851a06cee9747dcd0f891",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/staff/StaffSection.tsx": {
+    "mtime": 1787233965.764455,
+    "ast_hash": "ddf46cfe4357bde5e32a35585a8138c6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/config/icons.ts": {
+    "mtime": 1787231218.656093,
+    "ast_hash": "fcde90f97e9575dc61dfcf1d2b3fbd78",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/dashboard/DashboardSection.tsx": {
+    "mtime": 1788950403.3032656,
+    "ast_hash": "f136dd88e5feeaffba0a785715478f94",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/Sparkline.tsx": {
+    "mtime": 1787234963.740586,
+    "ast_hash": "ea33025f40b0088a2cce9f1c82ea776d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/ui/StatCard.tsx": {
+    "mtime": 1787234937.8454087,
+    "ast_hash": "2fb20a72fc8b634d68925f0901563e69",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/auth.tsx": {
+    "mtime": 1788514196.1084967,
+    "ast_hash": "bb31632db6abdf8c7824f1b9708927dc",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/compress-image.ts": {
+    "mtime": 1787237778.438454,
+    "ast_hash": "e874da6f9ea6d79d17264c44d459f4e1",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/badge/api.ts": {
+    "mtime": 1787444205.8284922,
+    "ast_hash": "7c6ce9b1324fb1b9e41b9e3e7943d362",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/badge/model.ts": {
+    "mtime": 1787444203.8453457,
+    "ast_hash": "668774df321a919562dc56f9de5bb8a6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/badges.ts": {
+    "mtime": 1787444224.8880339,
+    "ast_hash": "eef8af95bc92ad30cdc71c5cc471b6da",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/BadgeManagerDialog.tsx": {
+    "mtime": 1787462378.985541,
+    "ast_hash": "708cc694c5dc5744b456101aa7541112",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/multi-image-field.tsx": {
+    "mtime": 1787493658.817477,
+    "ast_hash": "f4f46bf48b1a831d29e9e5ab6b1002bc",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/slug.ts": {
+    "mtime": 1787462232.5618632,
+    "ast_hash": "fd950de780c8d9c7ff88360cd5dec7b9",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/banner/format.ts": {
+    "mtime": 1787472444.2348278,
+    "ast_hash": "03070965b3727484a84f486d90a28416",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/crop-image.ts": {
+    "mtime": 1787471920.3960295,
+    "ast_hash": "512b661d636606ec6f290414d1f0c6b5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/banner-image-field.tsx": {
+    "mtime": 1787472309.393634,
+    "ast_hash": "3e17710ac4af32f6f5dc179c16656555",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/lib/groupByCategory.ts": {
+    "mtime": 1787473133.8083935,
+    "ast_hash": "67729e9ac9554d1b92b508100f71ef30",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/lib/catalogSection.ts": {
+    "mtime": 1788831868.971869,
+    "ast_hash": "acfd1e9c3a4d471fb173459471229d95",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/lib/useCatalogScrollSpy.ts": {
+    "mtime": 1789631746.9068043,
+    "ast_hash": "91cc06fa5fd420c4225e2e8727ce0c1a",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/ui/CatalogCategorySection.tsx": {
+    "mtime": 1789631716.395837,
+    "ast_hash": "26774fda7498fb39533d6fa74a6def96",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/format.ts": {
+    "mtime": 1787493587.5724185,
+    "ast_hash": "0e5a7636f4613d1aa0a636d79a5220ad",
+    "semantic_hash": ""
+  },
+  "Tasks/TASK_inter.md": {
+    "mtime": 1787494635.2714186,
+    "ast_hash": "1eac0fee50065bf6766aa0eb899631c0",
+    "semantic_hash": ""
+  },
+  "pb_hooks/frontpad.pb.js": {
+    "mtime": 1788944333.45364,
+    "ast_hash": "6a259571b44ed1f791749ead51f3253f",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/config.js": {
+    "mtime": 1788950378.7668362,
+    "ast_hash": "8469df96e44368f08f8f77d786af1300",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/http.js": {
+    "mtime": 1787551079.549524,
+    "ast_hash": "4a46b4d9ebf2e0b994a23eeafcbf1baa",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/jobs.js": {
+    "mtime": 1787564324.420213,
+    "ast_hash": "42a1242c69b7e4bcf8a9472ee8ba7516",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/order.js": {
+    "mtime": 1788870754.748739,
+    "ast_hash": "7f2060dbef82798df678e8ba93efa857",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/send.js": {
+    "mtime": 1788870707.346851,
+    "ast_hash": "81c006ba2e3f3beb072bbfd71e90b043",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/sync.js": {
+    "mtime": 1787534493.5951283,
+    "ast_hash": "787db3f146dbcb43c5cbaab58245a34e",
+    "semantic_hash": ""
+  },
+  "pb_hooks/promo.pb.js": {
+    "mtime": 1788513728.9301612,
+    "ast_hash": "ba6997133cf56acd849315d752b4ea61",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/webhook.js": {
+    "mtime": 1788950381.6489022,
+    "ast_hash": "983fd58d42c84af82144ed9a842d6ebd",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/lib/stock.ts": {
+    "mtime": 1787497819.1618433,
+    "ast_hash": "5367289bbcf06726e06bba54e3426493",
+    "semantic_hash": ""
+  },
+  "Tasks/TASK_order.md": {
+    "mtime": 1787556631.60231,
+    "ast_hash": "13811151b4d14897c8747c2d760deb1b",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/providers/account.tsx": {
+    "mtime": 1789056254.712967,
+    "ast_hash": "bf5945c43fb9f2f69464628b6ba3f835",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/account/api.ts": {
+    "mtime": 1789056353.5023787,
+    "ast_hash": "4e6f59d9ee2c0fc7ccdb854757adb288",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/account/model.ts": {
+    "mtime": 1789056108.815428,
+    "ast_hash": "0569b88c660e2738838ee247b15c836d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/api/pb-client.ts": {
+    "mtime": 1787560492.4828682,
+    "ast_hash": "c538f7290b09a49e7155116580407dca",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/order-tracking/model/localOrders.ts": {
+    "mtime": 1789630065.5753474,
+    "ast_hash": "55b7b71fe733ec7086a89a18e5c6904a",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/profile.js": {
+    "mtime": 1788518161.2235384,
+    "ast_hash": "74d7d304db826c4b3c3b922f1be9e215",
+    "semantic_hash": ""
+  },
+  "pb_hooks/profile.pb.js": {
+    "mtime": 1788513675.3653603,
+    "ast_hash": "d108e58744c5a3389d0af8a9cee154eb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/CheckoutDialog.tsx": {
+    "mtime": 1789633582.835132,
+    "ast_hash": "0e54cf1ef250119e9f420e4de0876d32",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/modal.tsx": {
+    "mtime": 1788844847.580709,
+    "ast_hash": "32547c776ad89b12f7bc688c7d9338bd",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/lib/prices.ts": {
+    "mtime": 1787895652.110409,
+    "ast_hash": "386dde87ab5c2852ba869dfc1b7e1a33",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartPromo.tsx": {
+    "mtime": 1789633542.8645918,
+    "ast_hash": "cdfce20c81f196f9331e77387a52d0b4",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartTotals.tsx": {
+    "mtime": 1789633576.7085283,
+    "ast_hash": "c12b100c965808785f33ea458175314a",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/SumRow.tsx": {
+    "mtime": 1788850218.2314236,
+    "ast_hash": "167f3ca4fbfdeb47167da8792e775492",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/model/dialog.ts": {
+    "mtime": 1787563160.6852243,
+    "ast_hash": "61430fcf5a2e0f7a9e1fbf537f019423",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/model/useCheckout.ts": {
+    "mtime": 1788848277.2187054,
+    "ast_hash": "c359bfd6b5b2e416c1f130b75a0a24b6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/CashPricesPanel.tsx": {
+    "mtime": 1787895753.837884,
+    "ast_hash": "5f555b3cee6945bb1827b73213653af2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/background-location.ts": {
+    "mtime": 1788853012.936337,
+    "ast_hash": "f2705878fbe99b4c4c6e5ececea3c263",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/prices.js": {
+    "mtime": 1787895688.6360185,
+    "ast_hash": "3104abb4abda3662f7386daae3de341e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/order-tracking/lib/repeatOrder.ts": {
+    "mtime": 1787572184.2842758,
+    "ast_hash": "c063638f2bf0bc8b6eaa6538aefa2595",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/order-tracking/model/useLiveOrder.ts": {
+    "mtime": 1787572192.9448073,
+    "ast_hash": "d198bf61c0e17a7a494c580d8b490251",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/order-tracking/ui/OrderDetails.tsx": {
+    "mtime": 1788870050.0492613,
+    "ast_hash": "b9ffc33951c206891ccc27890f5b1b3d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/auth/AuthCallbackPage.tsx": {
+    "mtime": 1787675940.2199192,
+    "ast_hash": "ad3b56ce60dd3519a596e1e487d10e58",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/order/OrderTrackPage.tsx": {
+    "mtime": 1789055892.5982885,
+    "ast_hash": "886441c78f8c111c01ba81a1a4b79a4c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/profile/ProfilePage.tsx": {
+    "mtime": 1789055906.9260063,
+    "ast_hash": "9e5618a1872d0c4c9897463399c691f5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/profile/ui/LoginPanel.tsx": {
+    "mtime": 1788519244.602625,
+    "ast_hash": "a3b94d7712fba941ac488b024ace04bb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/profile/ui/PhoneOnboarding.tsx": {
+    "mtime": 1787884089.1492875,
+    "ast_hash": "f4216d18cb22f9bc852f91e3f40ae63e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/popover.tsx": {
+    "mtime": 1788851670.6978853,
+    "ast_hash": "dc84a9860042d5cc4bab9b02ae6fff8b",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/oauth.js": {
+    "mtime": 1789056252.1475995,
+    "ast_hash": "a67d30d54674518962ae794380eb2119",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/vkid.js": {
+    "mtime": 1787894710.4728994,
+    "ast_hash": "3853d46a781e750e2a07c425dbe9ae9c",
+    "semantic_hash": ""
+  },
+  "pb_hooks/vkid.pb.js": {
+    "mtime": 1787894711.3663976,
+    "ast_hash": "40f50e86719d5ff3a9128e0997b9266d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/account/vk-id.ts": {
+    "mtime": 1787894745.3850055,
+    "ast_hash": "6d2efd6a59ca1eff0f73beae29fc4bd0",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/profile/ui/VkOneTap.tsx": {
+    "mtime": 1788519258.7545948,
+    "ast_hash": "3a4b359bfa7667d28af0a770fe212ae9",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/account/vk-one-tap-session.ts": {
+    "mtime": 1787894729.732757,
+    "ast_hash": "13ea90b122d6b87f7a67aa13d16a7fbc",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/lib/VitrineScroll.tsx": {
+    "mtime": 1788854784.825081,
+    "ast_hash": "3255c444456b5b17137f26b2f27b9bb5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/account/vk-sdk-cdn.ts": {
+    "mtime": 1787894143.9905727,
+    "ast_hash": "af9a1188f0db7b340f1674d0448f7e54",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/vk/vkid-sdk.js": {
+    "mtime": 1787890006.3772838,
+    "ast_hash": "8273b4e5f588ad08266914bd7c39c087",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/scripts/copy-vkid-sdk.mjs": {
+    "mtime": 1787896494.835365,
+    "ast_hash": "8ac9a0782eb1848e11abccc6638ded61",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/size-template/api.ts": {
+    "mtime": 1787895603.9988034,
+    "ast_hash": "5433cf089ce132827d64e4bf4f40270d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/size-template/model.ts": {
+    "mtime": 1787895599.8683884,
+    "ast_hash": "26b84c570bc0f91dc1d1c0c800f1ba54",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/mocks/size-templates.ts": {
+    "mtime": 1787895605.29814,
+    "ast_hash": "4afd5d914cc17d6c3c0607a22958434d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/SizeTemplateManagerDialog.tsx": {
+    "mtime": 1787895724.7086582,
+    "ast_hash": "71f0975a834b250b9b8bdd5dcee6f820",
+    "semantic_hash": ""
+  },
+  "deploy.sh": {
+    "mtime": 1787896494.834384,
+    "ast_hash": "832215edb904c067d6c9bd37387a4998",
+    "semantic_hash": ""
+  },
+  "temp/inspect-vk-sdk.mjs": {
+    "mtime": 1787894061.5005817,
+    "ast_hash": "881305e4ba88be8fa8e0ed67097471af",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/scripts/sync-products-from-cash.mjs": {
+    "mtime": 1787915820.571251,
+    "ast_hash": "d5dfeb2df4068574db92b34be128d1aa",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/scripts/sync-nutrition-from-docx.mjs": {
+    "mtime": 1787927431.4864979,
+    "ast_hash": "ef3547eda6d0459acf0da759867cd18d",
+    "semantic_hash": ""
+  },
+  "temp/nutrition-shawarma.json": {
+    "mtime": 1787927429.8152692,
+    "ast_hash": "9a2b27828d36713211d3ff7209fc8544",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/scripts/sync-catalog-meta.mjs": {
+    "mtime": 1788017115.398945,
+    "ast_hash": "3afd1fca50479f604315f38ba85ee86f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/product/lib/nutrition-matrix.ts": {
+    "mtime": 1788016280.2559907,
+    "ast_hash": "f0ddcb1021a33563bef730520ae3d428",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/products/NutritionMatrix.tsx": {
+    "mtime": 1788016274.7692232,
+    "ast_hash": "32f2120c0c8bd738081853edfe5ea98f",
+    "semantic_hash": ""
+  },
+  "temp/composition-shawarma.json": {
+    "mtime": 1788017099.5080776,
+    "ast_hash": "c28b392334c5b7c31231b65c3b13f15a",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/CartLineTitle.tsx": {
+    "mtime": 1788852962.2592716,
+    "ast_hash": "3b74ab219bce41fe11fab17646812cb6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/AddressSection.tsx": {
+    "mtime": 1788108217.38044,
+    "ast_hash": "6912a67787162fa6ad7d49f02fc4c4b8",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/CheckoutLineRow.tsx": {
+    "mtime": 1788854806.1789987,
+    "ast_hash": "7ef20942f53ae2f357017175e090660a",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/CheckoutModeToggle.tsx": {
+    "mtime": 1788107851.4593217,
+    "ast_hash": "a0734051e90e15a6c4dbc4921fc1d58e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/CheckoutPromoField.tsx": {
+    "mtime": 1788108225.2434182,
+    "ast_hash": "8b3efec1c6922bbb652d23bca9dbcb8e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/CheckoutTrustBadges.tsx": {
+    "mtime": 1788107925.185988,
+    "ast_hash": "a406482cf25cf23c781218496085dbaa",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/checkout/ui/SafePaymentBanner.tsx": {
+    "mtime": 1788107853.8005695,
+    "ast_hash": "e566c91e93fb9e8645e2448e92b07fe4",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/floating-field.tsx": {
+    "mtime": 1788108217.38044,
+    "ast_hash": "ab4af117fbba9b6e060dd2238416cfed",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/icon-input.tsx": {
+    "mtime": 1788107833.658664,
+    "ast_hash": "918d9d5730075601e380ee1eb5b616b7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/account/ui/VkOneTap.tsx": {
+    "mtime": 1788844848.2903857,
+    "ast_hash": "4f2943ba1a5e6c0186308f062711b002",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/activity-log/api.ts": {
+    "mtime": 1788513790.7888331,
+    "ast_hash": "f641bd64f3720594704397fa7260e186",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/activity-log/model.ts": {
+    "mtime": 1788513790.6924598,
+    "ast_hash": "27dcbc077db690b03edd22b90bdbcf4e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/bonus/api.ts": {
+    "mtime": 1788518129.3075569,
+    "ast_hash": "c0ee899157b7500026842c5676c6cc6e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/bonus/lib/earn.ts": {
+    "mtime": 1788518107.0874636,
+    "ast_hash": "fa8300127187cacffe40f7776c23e011",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/bonus/model.ts": {
+    "mtime": 1788947278.7649755,
+    "ast_hash": "e2e66ec919e6424af5b92a7058f4d323",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/cart/ui/BonusEarnHint.tsx": {
+    "mtime": 1788830508.7628975,
+    "ast_hash": "c0b4d5458028e80e1226cba265f43703",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/engagement/lib/storage.ts": {
+    "mtime": 1788870008.3468995,
+    "ast_hash": "2b33f703047088c73623e7f71dd152df",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/engagement/ui/AuthButtons.tsx": {
+    "mtime": 1788519259.2085724,
+    "ast_hash": "5343eb1a8c2024cdc65a3198a582935f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/engagement/ui/EngagementHost.tsx": {
+    "mtime": 1788870011.5483842,
+    "ast_hash": "bb7941a1e4916da826ba3c6cd6fc0a24",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/engagement/ui/InstallAppModal.tsx": {
+    "mtime": 1788870102.0001047,
+    "ast_hash": "70bef9f6ec798412f6d0b8233eeb466c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/engagement/ui/RegistrationBonusModal.tsx": {
+    "mtime": 1788844848.2909055,
+    "ast_hash": "c70ddd7d3e80943c1230b03178df327d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/activity-logs/LogsSection.tsx": {
+    "mtime": 1788515255.3441632,
+    "ast_hash": "85d4731e1fdf6eac44e528bb74d9692c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/admin/sections/bonuses/BonusesSection.tsx": {
+    "mtime": 1788518283.4380467,
+    "ast_hash": "489b6a20fb45da2b5deb2c0bf9152fcb",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/coin-icon.tsx": {
+    "mtime": 1788831929.1777036,
+    "ast_hash": "f4cee855053f71626473600fb92a9300",
+    "semantic_hash": ""
+  },
+  "pb_hooks/audit.pb.js": {
+    "mtime": 1788513658.400451,
+    "ast_hash": "b686494ea27e5fafd052b740bb446517",
+    "semantic_hash": ""
+  },
+  "pb_hooks/bonus.pb.js": {
+    "mtime": 1788518159.4267783,
+    "ast_hash": "163c2f33cba8a940a54f50c8b8ab0e9b",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/audit.js": {
+    "mtime": 1788513654.6139739,
+    "ast_hash": "0f45fbd8f5ea851249128ee55eb2bb46",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/bonus.js": {
+    "mtime": 1788869894.4337416,
+    "ast_hash": "9680f0bbcd08c4820df5cee21104e13d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/coin.svg": {
+    "mtime": 1788520548.2879632,
+    "ast_hash": "7f532c251861e97fc6f5b6fc26392547",
+    "semantic_hash": ""
+  },
+  "temp/moneta.svg": {
+    "mtime": 1788520548.2879632,
+    "ast_hash": "7f532c251861e97fc6f5b6fc26392547",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/hooks/useAxisLockedHorizontalScroll.ts": {
+    "mtime": 1789629892.0869167,
+    "ast_hash": "3f068596f4220059521061e6173a10e6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/icons/coin.png": {
+    "mtime": 1788831853.0612884,
+    "ast_hash": "ee8218c5b751833cf75a55bb731d4119",
+    "semantic_hash": ""
+  },
+  "temp/\u043c\u043e\u043d\u0435\u0442\u0430.png": {
+    "mtime": 1788829635.5569894,
+    "ast_hash": "11c2a5d2d3304cebd27f58550e327e89",
+    "semantic_hash": ""
+  },
+  "temp/\u043c\u043e\u043d\u0435\u0442\u0430_1.png": {
+    "mtime": 1788831853.0612884,
+    "ast_hash": "ee8218c5b751833cf75a55bb731d4119",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/hooks/useScrollEdgeCues.ts": {
+    "mtime": 1788839346.7873254,
+    "ast_hash": "855b37ee0e44d5732070bad975249b93",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/scroll-edge-button.tsx": {
+    "mtime": 1788838539.4214327,
+    "ast_hash": "9f097bd03cfd0868f18ac4ff439aa1f7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/theme-image.ts": {
+    "mtime": 1788837581.7729683,
+    "ast_hash": "a3de5137c8a4269b8033828171b51d09",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/photo-theme-toggle.tsx": {
+    "mtime": 1788837727.9331565,
+    "ast_hash": "3cf06a88fa64e036a44a225eff362d1e",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/ui/theme-aware-image.tsx": {
+    "mtime": 1789633463.9974787,
+    "ast_hash": "a8e2bc9cebaa34c0026fb4b5f5729a55",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/shared/lib/phone.ts": {
+    "mtime": 1788850213.6705155,
+    "ast_hash": "352b25ee37151da745a2c6876a9a007f",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/entities/bonus/lib/history.tsx": {
+    "mtime": 1788947276.211727,
+    "ast_hash": "4e2428fe1e90f1e5e5f79fa5e2aa2b3c",
+    "semantic_hash": ""
+  },
+  "docs/\u041d\u0410\u0421\u0422\u0420\u041e\u0419\u041a\u0410_\u041a\u0410\u0421\u0421\u042b.md": {
+    "mtime": 1788950435.9737618,
+    "ast_hash": "689af074be343d47e8b0b0ed14f8fb05",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/favorites/model/store.ts": {
+    "mtime": 1789056471.7712412,
+    "ast_hash": "575bc88c1b83bc94e45b81603e9fad57",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/rating/api.ts": {
+    "mtime": 1789055856.559921,
+    "ast_hash": "9eb35dbd66b8e7921431bcf8c0894b3c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/rating/ui/RateOrderButton.tsx": {
+    "mtime": 1789055862.9854155,
+    "ast_hash": "adbc2e5ba792d7f5d6b002e5ac72b3ff",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/rating/ui/RateOrderDialog.tsx": {
+    "mtime": 1789055852.3313026,
+    "ast_hash": "138fe23de52ee6d62d4f7a97d6a617c6",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/home/ui/MobileFavorites.tsx": {
+    "mtime": 1789631780.9437675,
+    "ast_hash": "7e5a5836e3e86f05d3c70f023889a4f1",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/ui/CriterionHint.tsx": {
+    "mtime": 1789055741.9643953,
+    "ast_hash": "336b5c69baf24925b054cd499f7f3f47",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/widgets/mobile/MobileCategoryBar.tsx": {
+    "mtime": 1789631770.8272202,
+    "ast_hash": "5b5c8edae16facfa24c462784e7aee18",
+    "semantic_hash": ""
+  },
+  "pb_hooks/lib/ratings.js": {
+    "mtime": 1789055798.4332633,
+    "ast_hash": "970e2f6b698d2b16531804ccedbf95db",
+    "semantic_hash": ""
+  },
+  "pb_hooks/ratings.pb.js": {
+    "mtime": 1789055798.433804,
+    "ast_hash": "c1c5accbdb42d3f1683bf2fcea863270",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177481.json": {
+    "mtime": 1789177481.5476382,
+    "ast_hash": "bbcd0aced309c71314da039954ddada2",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177550.json": {
+    "mtime": 1789177550.4439332,
+    "ast_hash": "88a5b1665a0bb7926371f9f7d4ba6d89",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177585.json": {
+    "mtime": 1789177585.8302977,
+    "ast_hash": "574d4711abffcc90b4c670d0791707e8",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177618.json": {
+    "mtime": 1789177618.277574,
+    "ast_hash": "944d9ab0bb2ab42f899a78f82544f21c",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177625.json": {
+    "mtime": 1789177625.5646014,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177626.json": {
+    "mtime": 1789177626.7919874,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177628.json": {
+    "mtime": 1789177628.4502919,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177629.json": {
+    "mtime": 1789177629.753733,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177630.json": {
+    "mtime": 1789177630.9244797,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177631.json": {
+    "mtime": 1789177631.7833605,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177632.json": {
+    "mtime": 1789177632.257046,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pgbackup/pinegrow_1789177957.json": {
+    "mtime": 1789177957.1094778,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/_pginfo/fonts.json": {
+    "mtime": 1789177481.1507468,
+    "ast_hash": "22efd32ea132fbf6241ae724cf936898",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/pinegrow.json": {
+    "mtime": 1789177957.1099813,
+    "ast_hash": "04e235157ebeee7057339f2b8c338524",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/order-tracking/model/useHasPlacedOrder.ts": {
+    "mtime": 1789630071.0394948,
+    "ast_hash": "e4c071fc0ad80fb402cf39548e2f3133",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/theme-toggle/ThemePeekButton.tsx": {
+    "mtime": 1789637000.3244803,
+    "ast_hash": "245c6257c003617aa55c386ce4064331",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/ui/ProductSkeleton.tsx": {
+    "mtime": 1789634193.7695825,
+    "ast_hash": "9c292972231377f06c294bbe0b981ad5",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/pages/product/model/chrome.ts": {
+    "mtime": 1789634233.450466,
+    "ast_hash": "96ebf41d859b1d27a358d6be4f8a8693",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/app/providers/graphics.tsx": {
+    "mtime": 1789635396.5214958,
+    "ast_hash": "f104391e253f8c31ad4b8b502b6b5437",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/src/features/theme-toggle/DisplaySettingsModal.tsx": {
+    "mtime": 1789635528.32775,
+    "ast_hash": "69b3c3a9d056e8bfe06731a09f43dede",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/scripts/gen-pwa-icons.mjs": {
+    "mtime": 1789637076.3923821,
+    "ast_hash": "6c282f02f4e66a16e99f6b0680abfad7",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/logo/pwa-180.png": {
+    "mtime": 1789637092.369,
+    "ast_hash": "a38df5fcf29a4e7e514a329d6e3d8cce",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/logo/pwa-192.png": {
+    "mtime": 1789637092.463,
+    "ast_hash": "439b0bd6f8a94e7470c1a6865c10e90d",
+    "semantic_hash": ""
+  },
+  "apps/shashlik-web/public/logo/pwa-512.png": {
+    "mtime": 1789637092.591,
+    "ast_hash": "6646c1228b35b12bd11346de21f31a0f",
+    "semantic_hash": ""
+  }
+}

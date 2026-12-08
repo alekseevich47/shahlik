@@ -27,13 +27,23 @@ onBootstrap(function (e) {
       $app.findRecordById(collectionName, singletonId)
       return
     } catch (err) {
-      // singleton может отсутствовать (dev/переезд базы)
+      // singleton или коллекция могут отсутствовать (свежая БД / до импорта schema)
     }
 
-    var collection = $app.findCollectionByNameOrId(collectionName)
-    var record = new Record(collection)
-    record.id = singletonId
-    $app.save(record)
+    try {
+      var collection = $app.findCollectionByNameOrId(collectionName)
+      var record = new Record(collection)
+      record.id = singletonId
+      $app.save(record)
+    } catch (createErr) {
+      $app.logger().warn(
+        "singleton bootstrap skipped",
+        "collection",
+        collectionName,
+        "error",
+        String(createErr),
+      )
+    }
   }
 
   ensureSingleton("settings")

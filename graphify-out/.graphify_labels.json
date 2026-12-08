@@ -109,6 +109,10 @@
   "107": "vk-sdk-cdn.ts",
   "108": "formatPrice",
   "109": "localOrders.ts",
+  "110": "react",
+  "111": "react-router-dom",
   "112": "ProductsSection",
+  "113": "sonner",
+  "114": "tailwind-merge",
   "122": "ratings.pb.js"
 }
